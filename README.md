@@ -96,7 +96,7 @@
 
 ![Top Rated](https://img.shields.io/badge/%E2%AD%90_Top_Rated_Seller-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)
 ![Rating](https://img.shields.io/badge/Rating-5.0_%E2%98%85-1DBF73?style=for-the-badge)
-![Reviews](https://img.shields.io/badge/244_Reviews-1DBF73?style=for-the-badge)
+![Reviews](https://img.shields.io/badge/251_Reviews-1DBF73?style=for-the-badge)
 
 | 💬 Communication | 🎯 Quality of Delivery | 💰 Value of Delivery |
 |:---:|:---:|:---:|
