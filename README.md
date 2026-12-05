@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17072B,100:8B5CF6&height=180&section=header&text=Hamza%20Amir&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Full%20Stack%20Developer&descAlignY=58&descSize=18" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Hamza+Amir+%F0%9F%91%8B;Full+Stack+Developer+%E2%9A%A1;Level+2+Seller+on+Fiverr+%E2%AD%90;Web+%26+Mobile+%7C+React+%C2%B7+Next.js+%C2%B7+React+Native;Building+scalable+products+since+2022+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Hamza+Amir+%F0%9F%91%8B;Full+Stack+Developer+%E2%9A%A1;Top+Rated+Seller+on+Fiverr+%E2%AD%90;Web+%26+Mobile+%7C+React+%C2%B7+Next.js+%C2%B7+React+Native;Building+scalable+products+since+2022+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <br/>
 
@@ -24,7 +24,7 @@
 
 <div align="center">
 
-![Experience](https://img.shields.io/badge/Experience-3%2B_Years-8B5CF6?style=for-the-badge&logo=clockify&logoColor=white)
+![Experience](https://img.shields.io/badge/Experience-4%2B_Years-8B5CF6?style=for-the-badge&logo=clockify&logoColor=white)
 ![Projects](https://img.shields.io/badge/Projects-30%2B_Shipped-1DBF73?style=for-the-badge&logo=rocket&logoColor=white)
 ![Feedback](https://img.shields.io/badge/Positive_Feedback-90%25-FF6B35?style=for-the-badge&logo=thumbsup&logoColor=white)
 ![Bugs](https://img.shields.io/badge/Bugs_Fixed-%E2%88%9E-6C3483?style=for-the-badge&logo=codesandbox&logoColor=white)
@@ -33,7 +33,7 @@
 
 ![Role](https://img.shields.io/badge/Role-Full_Stack_Developer-8B5CF6?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Focus](https://img.shields.io/badge/Focus-Web_%26_Mobile_Products-0078D4?style=for-the-badge&logo=react&logoColor=white)
-![Fiverr](https://img.shields.io/badge/Fiverr-Level_2_Seller_%E2%AD%90-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)
+![Fiverr](https://img.shields.io/badge/Fiverr-Top_Rated_Seller_%E2%AD%90-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)
 ![Available](https://img.shields.io/badge/Status-Open_to_Work-2EA043?style=for-the-badge&logo=handshake&logoColor=white)
 
 </div>
@@ -90,11 +90,11 @@
 
 --- -->
 
-## 🏅 Fiverr — Level 2 Seller
+## 🏅 Fiverr — Top Rated Seller
 
 <div align="center">
 
-![Level 2](https://img.shields.io/badge/%E2%AD%90_Level_2_Seller-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)
+![Top Rated](https://img.shields.io/badge/%E2%AD%90_Top_Rated_Seller-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)
 ![Rating](https://img.shields.io/badge/Rating-5.0_%E2%98%85-1DBF73?style=for-the-badge)
 ![Reviews](https://img.shields.io/badge/244_Reviews-1DBF73?style=for-the-badge)
 
